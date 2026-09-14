@@ -87,6 +87,3 @@ python3 test.py --pcap
 
 * Ubuntu 24.04 LTS, gcc (build essential), Python 3.12
 
-## Tested with
-
-* Ubuntu 24.04 LTS, gcc (build essential), Python 3.12
